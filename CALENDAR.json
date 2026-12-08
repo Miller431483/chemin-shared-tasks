@@ -17,7 +17,8 @@
   "Plan 30 jours approuvé par Rajo 2026-12-07 : 7 déc. 2026–5 janv. 2027 jours de publication, 6 janv. transition seulement. Crowley Ép. 1–5 déc. 7/9/11/13/15 (Ép. 1 manqué, la série démarre en pratique avec l'Ép. 2 le 9 déc.), Corpus Hermeticum déc. 17/19/21/23/25, shorts Tarot en parallèle, singles Agrippa 8 déc., Viaud 12 déc., Baphomet 16 déc., Buis 20 déc., Paracelse 24 déc., Uriel 28 déc. CALENDAR.json reconstruit 2026-12-08 ; entrées du 7 déc. remplacées, 11 nov.–6 déc. conservées comme historique.",
   "Hector Mellin, Tradition et pentacles (book 2992), vérifié 266 pages dans le PDF Drive (pdfinfo, 8 déc. 2026) — la note antérieure « pas de nombre de pages vérifié » est dépassée ; livre du soir sam. 12 déc. 2026.",
   "Créneau principal du 10 déc. 12:30 : Uriel retiré le 2026-12-08 (Rajo) — Uriel reste uniquement le single du 28 déc. ; le créneau du 10 déc. est libre, à remplir par un épisode ou un single.",
-  "Créneaux principaux non remplis : 14, 18, 22, 26, 27 déc. et 29 déc.–5 janv. ; courts non remplis : 7–16, 18, 20, 22, 24, 26 déc.–5 janv. — il faut des épisodes, des singles ou du matériel de court supplémentaire."
+  "Créneaux principaux non remplis : 14, 18, 22, 26, 27 déc. et 29 déc.–5 janv. ; courts non remplis : 7–16, 18, 20, 22, 24, 26 déc.–5 janv. — il faut des épisodes, des singles ou du matériel de court supplémentaire.",
+  "Crowley re-sequenced 8 Dec 2026 (Rajo): Ep 1 airs Wed 9 Dec, Ep 2 postponed to Thu 10 Dec; Eps 3–5 unchanged (11/13/15 Dec). The Dec 7 Ep 1 slot stays cancelled (missed)."
  ],
  "entries": [
   {
@@ -1707,7 +1708,7 @@
    "type": "Explanation long video",
    "topic": "CROWLEY, ÉPISODE 1/5. L'entrée dans la Golden Dawn en 1898",
    "source": "Crowley series, Ep 1",
-   "notes": "Cancelled. Ep 1 slot missed — cannot be produced from scratch by the 12:30 slot; the Crowley run starts in practice with Ep 2 on Wed 9 Dec. Same video as TikTok 20:30 (also cancelled).",
+   "notes": "Cancelled. Ep 1 slot missed — cannot be produced from scratch by the 12:30 slot. Ep 1 moved to Wed 9 Dec; production starts Tue 8 Dec. Same video as TikTok 20:30 (also cancelled).",
    "status": "cancelled"
   },
   {
@@ -1747,7 +1748,7 @@
    "type": "Explanation long video",
    "topic": "CROWLEY, ÉPISODE 1/5. L'entrée dans la Golden Dawn en 1898",
    "source": "Crowley series, Ep 1",
-   "notes": "Cancelled. Ep 1 slot missed — cannot be produced from scratch by the 12:30 slot; the Crowley run starts in practice with Ep 2 on Wed 9 Dec. Same video as Facebook 12:30 Reel (also cancelled).",
+   "notes": "Cancelled. Ep 1 slot missed — cannot be produced from scratch by the 12:30 slot. Ep 1 moved to Wed 9 Dec; production starts Tue 8 Dec. Same video as Facebook 12:30 Reel (also cancelled).",
    "status": "cancelled"
   },
   {
@@ -1825,9 +1826,9 @@
    "time": "12:30",
    "platform": "Facebook",
    "type": "Explanation long video",
-   "topic": "CROWLEY, ÉPISODE 2/5. Liber AL vel Legis, Le Caire, 8–10 avril 1904",
-   "source": "Crowley series, Ep 2",
-   "notes": "Planned. Main video, 40-65s. Brief ready (Liber AL, Cairo 8–10 April 1904); awaiting Rajo's go Tue 8 Dec morning. Same video as TikTok 20:30.",
+   "topic": "CROWLEY, ÉPISODE 1/5. L'entrée dans la Golden Dawn en 1898",
+   "source": "Crowley series, Ep 1",
+   "notes": "Planned. Main video, 40-65s. Production starts Tue 8 Dec 2026 (Wise pass first); moved from Mon 7 Dec, whose slot was missed. Same video as TikTok 20:30.",
    "status": "planned"
   },
   {
@@ -1865,9 +1866,9 @@
    "time": "20:30",
    "platform": "TikTok",
    "type": "Explanation long video",
-   "topic": "CROWLEY, ÉPISODE 2/5. Liber AL vel Legis, Le Caire, 8–10 avril 1904",
-   "source": "Crowley series, Ep 2",
-   "notes": "Planned. Main video, 40-65s. Brief ready (Liber AL, Cairo 8–10 April 1904); awaiting Rajo's go Tue 8 Dec morning. Same video as Facebook 12:30 Reel.",
+   "topic": "CROWLEY, ÉPISODE 1/5. L'entrée dans la Golden Dawn en 1898",
+   "source": "Crowley series, Ep 1",
+   "notes": "Planned. Main video, 40-65s. Production starts Tue 8 Dec 2026 (Wise pass first); moved from Mon 7 Dec, whose slot was missed. Same video as Facebook 12:30 Reel.",
    "status": "planned"
   },
   {
@@ -1885,9 +1886,9 @@
    "time": "12:30",
    "platform": "Facebook",
    "type": "Explanation long video",
-   "topic": "[Créneau libre — contenu à décider]",
-   "source": "30-day plan (7 Dec 2026): main slot unfilled.",
-   "notes": "Main slot unfilled in the 30-day plan — needs a series episode or single. Same video as TikTok 20:30.",
+   "topic": "CROWLEY, ÉPISODE 2/5. Liber AL vel Legis, Le Caire, 8–10 avril 1904",
+   "source": "Crowley series, Ep 2",
+   "notes": "Planned. Main video, 40-65s. Brief ready (Liber AL, Cairo 8–10 April 1904); postponed one day from Wed 9 Dec so Ep 1 airs first. Same video as TikTok 20:30.",
    "status": "planned"
   },
   {
@@ -1925,9 +1926,9 @@
    "time": "20:30",
    "platform": "TikTok",
    "type": "Explanation long video",
-   "topic": "[Créneau libre — contenu à décider]",
-   "source": "30-day plan (7 Dec 2026): main slot unfilled.",
-   "notes": "Main slot unfilled in the 30-day plan — needs a series episode or single. Same video as Facebook 12:30 Reel.",
+   "topic": "CROWLEY, ÉPISODE 2/5. Liber AL vel Legis, Le Caire, 8–10 avril 1904",
+   "source": "Crowley series, Ep 2",
+   "notes": "Planned. Main video, 40-65s. Brief ready (Liber AL, Cairo 8–10 April 1904); postponed one day from Wed 9 Dec so Ep 1 airs first. Same video as Facebook 12:30 Reel.",
    "status": "planned"
   },
   {
